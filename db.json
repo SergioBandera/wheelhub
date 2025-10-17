@@ -1,0 +1,404 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "birthdate": "1990-01-01",
+      "rol": "Administrador",
+      "user": "johndoe",
+      "password": "password1",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "birthdate": "1992-02-02",
+      "rol": "Usuario",
+      "user": "janesmith",
+      "password": "password2",
+      "status": "verified"
+    },
+    {
+      "id": 3,
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "birthdate": "1993-03-03",
+      "rol": "Usuario",
+      "user": "alicejohnson",
+      "password": "password3",
+      "status": "onRevision"
+    },
+    {
+      "id": 4,
+      "name": "Bob Brown",
+      "email": "bob.brown@example.com",
+      "birthdate": "1994-04-04",
+      "rol": "Administrador",
+      "user": "bobbrown",
+      "password": "password4",
+      "status": "pending"
+    },
+    {
+      "id": 5,
+      "name": "Charlie Davis",
+      "email": "charlie.davis@example.com",
+      "birthdate": "1995-05-05",
+      "rol": "Usuario",
+      "user": "charliedavis",
+      "password": "password5",
+      "status": "verified"
+    },
+    {
+      "id": 6,
+      "name": "Diana Evans",
+      "email": "diana.evans@example.com",
+      "birthdate": "1996-06-06",
+      "rol": "Administrador",
+      "user": "dianaevans",
+      "password": "password6",
+      "status": "onRevision"
+    },
+    {
+      "id": 7,
+      "name": "Frank Green",
+      "email": "frank.green@example.com",
+      "birthdate": "1997-07-07",
+      "rol": "Usuario",
+      "user": "frankgreen",
+      "password": "password7",
+      "status": "pending"
+    },
+    {
+      "id": 8,
+      "name": "Grace Harris",
+      "email": "grace.harris@example.com",
+      "birthdate": "1998-08-08",
+      "rol": "Usuario",
+      "user": "graceharris",
+      "password": "password8",
+      "status": "verified"
+    },
+    {
+      "id": 9,
+      "name": "Hank Ingram",
+      "email": "hank.ingram@example.com",
+      "birthdate": "1999-09-09",
+      "rol": "Administrador",
+      "user": "hankingram",
+      "password": "password9",
+      "status": "onRevision"
+    },
+    {
+      "id": 10,
+      "name": "Ivy Jackson",
+      "email": "ivy.jackson@example.com",
+      "birthdate": "2000-10-10",
+      "rol": "Usuario",
+      "user": "ivyjackson",
+      "password": "password10",
+      "status": "pending"
+    },
+    {
+      "id": 11,
+      "name": "Jack King",
+      "email": "jack.king@example.com",
+      "birthdate": "1991-11-11",
+      "rol": "Usuario",
+      "user": "jackking",
+      "password": "password11",
+      "status": "verified"
+    },
+    {
+      "id": 12,
+      "name": "Kathy Lee",
+      "email": "kathy.lee@example.com",
+      "birthdate": "1992-12-12",
+      "rol": "Administrador",
+      "user": "kathylee",
+      "password": "password12",
+      "status": "onRevision"
+    },
+    {
+      "id": 13,
+      "name": "Larry Moore",
+      "email": "larry.moore@example.com",
+      "birthdate": "1993-01-13",
+      "rol": "Usuario",
+      "user": "larrymoore",
+      "password": "password13",
+      "status": "pending"
+    },
+    {
+      "id": 14,
+      "name": "Mona Nelson",
+      "email": "mona.nelson@example.com",
+      "birthdate": "1994-02-14",
+      "rol": "Usuario",
+      "user": "monanelson",
+      "password": "password14",
+      "status": "verified"
+    },
+    {
+      "id": 15,
+      "name": "Nate Owens",
+      "email": "nate.owens@example.com",
+      "birthdate": "1995-03-15",
+      "rol": "Administrador",
+      "user": "nateowens",
+      "password": "password15",
+      "status": "onRevision"
+    },
+    {
+      "id": 16,
+      "name": "Olivia Perez",
+      "email": "olivia.perez@example.com",
+      "birthdate": "1996-04-16",
+      "rol": "Usuario",
+      "user": "oliviaperez",
+      "password": "password16",
+      "status": "pending"
+    },
+    {
+      "id": 17,
+      "name": "Paul Quinn",
+      "email": "paul.quinn@example.com",
+      "birthdate": "1997-05-17",
+      "rol": "Usuario",
+      "user": "paulquinn",
+      "password": "password17",
+      "status": "verified"
+    },
+    {
+      "id": 18,
+      "name": "Queen Roberts",
+      "email": "queen.roberts@example.com",
+      "birthdate": "1998-06-18",
+      "rol": "Administrador",
+      "user": "queenroberts",
+      "password": "password18",
+      "status": "onRevision"
+    },
+    {
+      "id": 19,
+      "name": "Rick Scott",
+      "email": "rick.scott@example.com",
+      "birthdate": "1999-07-19",
+      "rol": "Usuario",
+      "user": "rickscott",
+      "password": "password19",
+      "status": "pending"
+    },
+    {
+      "id": 20,
+      "name": "Sara Thompson",
+      "email": "sara.thompson@example.com",
+      "birthdate": "2000-08-20",
+      "rol": "Usuario",
+      "user": "sarathompson",
+      "password": "password20",
+      "status": "verified"
+    },
+    {
+      "id": 21,
+      "name": "Tom Underwood",
+      "email": "tom.underwood@example.com",
+      "birthdate": "1991-09-21",
+      "rol": "Administrador",
+      "user": "tomunderwood",
+      "password": "password21",
+      "status": "onRevision"
+    },
+    {
+      "id": 22,
+      "name": "Ursula Valentine",
+      "email": "ursula.valentine@example.com",
+      "birthdate": "1992-10-22",
+      "rol": "Usuario",
+      "user": "ursulavalentine",
+      "password": "password22",
+      "status": "pending"
+    },
+    {
+      "id": 23,
+      "name": "Victor White",
+      "email": "victor.white@example.com",
+      "birthdate": "1993-11-23",
+      "rol": "Usuario",
+      "user": "victorwhite",
+      "password": "password23",
+      "status": "verified"
+    },
+    {
+      "id": 24,
+      "name": "Wendy Xanders",
+      "email": "wendy.xanders@example.com",
+      "birthdate": "1994-12-24",
+      "rol": "Administrador",
+      "user": "wendyxanders",
+      "password": "password24",
+      "status": "onRevision"
+    },
+    {
+      "id": 25,
+      "name": "Xavier Young",
+      "email": "xavier.young@example.com",
+      "birthdate": "1995-01-25",
+      "rol": "Usuario",
+      "user": "xavieryoung",
+      "password": "password25",
+      "status": "pending"
+    },
+    {
+      "id": 26,
+      "name": "Yara Zane",
+      "email": "yara.zane@example.com",
+      "birthdate": "1996-02-26",
+      "rol": "Administrador",
+      "user": "yarazane",
+      "password": "password26",
+      "status": "verified"
+    },
+    {
+      "id": 27,
+      "name": "Zack Allen",
+      "email": "zack.allen@example.com",
+      "birthdate": "1997-03-27",
+      "rol": "Usuario",
+      "user": "zackallen",
+      "password": "password27",
+      "status": "onRevision"
+    },
+    {
+      "id": 28,
+      "name": "Amy Brooks",
+      "email": "amy.brooks@example.com",
+      "birthdate": "1998-04-28",
+      "rol": "Usuario",
+      "user": "amybrooks",
+      "password": "password28",
+      "status": "pending"
+    },
+    {
+      "id": 29,
+      "name": "Brian Clark",
+      "email": "brian.clark@example.com",
+      "birthdate": "1999-05-29",
+      "rol": "Administrador",
+      "user": "brianclark",
+      "password": "password29",
+      "status": "verified"
+    },
+    {
+      "id": 30,
+      "name": "Cathy Diaz",
+      "email": "cathy.diaz@example.com",
+      "birthdate": "2000-06-30",
+      "rol": "Usuario",
+      "user": "cathydiaz",
+      "password": "password30",
+      "status": "onRevision"
+    },
+    {
+      "id": 31,
+      "name": "David Edwards",
+      "email": "david.edwards@example.com",
+      "birthdate": "1991-07-31",
+      "rol": "Usuario",
+      "user": "davidedwards",
+      "password": "password31",
+      "status": "pending"
+    },
+    {
+      "id": 32,
+      "name": "Eva Foster",
+      "email": "eva.foster@example.com",
+      "birthdate": "1992-08-01",
+      "rol": "Administrador",
+      "user": "evafoster",
+      "password": "password32",
+      "status": "verified"
+    },
+    {
+      "id": 33,
+      "name": "Fred Gray",
+      "email": "fred.gray@example.com",
+      "birthdate": "1993-09-02",
+      "rol": "Usuario",
+      "user": "fredgray",
+      "password": "password33",
+      "status": "onRevision"
+    },
+    {
+      "id": 34,
+      "name": "Gina Hall",
+      "email": "gina.hall@example.com",
+      "birthdate": "1994-10-03",
+      "rol": "Usuario",
+      "user": "ginahall",
+      "password": "password34",
+      "status": "pending"
+    },
+    {
+      "id": 35,
+      "name": "Harry Ivan",
+      "email": "harry.ivan@example.com",
+      "birthdate": "1995-11-04",
+      "rol": "Administrador",
+      "user": "harryivan",
+      "password": "password35",
+      "status": "verified"
+    },
+    {
+      "id": 36,
+      "name": "Isla Johnson",
+      "email": "isla.johnson@example.com",
+      "birthdate": "1996-12-05",
+      "rol": "Usuario",
+      "user": "islajohnson",
+      "password": "password36",
+      "status": "onRevision"
+    },
+    {
+      "id": 37,
+      "name": "Jake King",
+      "email": "jake.king@example.com",
+      "birthdate": "1997-01-06",
+      "rol": "Usuario",
+      "user": "jakeking",
+      "password": "password37",
+      "status": "pending"
+    },
+    {
+      "id": 38,
+      "name": "Kelly Lewis",
+      "email": "kelly.lewis@example.com",
+      "birthdate": "1998-02-07",
+      "rol": "Administrador",
+      "user": "kellylewis",
+      "password": "password38",
+      "status": "verified"
+    },
+    {
+      "id": 39,
+      "name": "Liam Martin",
+      "email": "liam.martin@example.com",
+      "birthdate": "1999-03-08",
+      "rol": "Usuario",
+      "user": "liammartin",
+      "password": "password39",
+      "status": "onRevision"
+    },
+    {
+      "id": 40,
+      "name": "Mia Nelson",
+      "email": "mia.nelson@example.com",
+      "birthdate": "2000-04-09",
+      "rol": "Usuario",
+      "user": "mianelson",
+      "password": "password40",
+      "status": "pending"
+    }
+  ]
+}
